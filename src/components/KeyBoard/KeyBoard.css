@@ -1,0 +1,32 @@
+.row {
+  display: flex;
+  text-align: center;
+  justify-content: center;
+}
+
+.letter-row {
+  display: flex;
+  align-items: center;
+}
+
+span {
+  background-color: grey;
+  color: white;
+  font-weight: var(--font-bold);
+  font-size: var(--font-md);
+  margin: 0.25em;
+  border-radius: 4px;
+  padding: 0.25em;
+  cursor: pointer;
+}
+
+.game-over-message {
+  color: var(--color-green);
+  font-size: var(--font-lg);
+  font-weight: var(--font-bold);
+  margin-bottom: 10px;
+  text-align: center;
+  background: rgba(0,0,0,0.5);
+  padding: 10px;
+  border-radius: 8px;
+}
