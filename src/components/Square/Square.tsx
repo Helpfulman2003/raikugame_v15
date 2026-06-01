@@ -3,7 +3,6 @@ import "./Square.css"
 import {motion} from "framer-motion"
 import { useSelector } from 'react-redux'
 import { rootState } from '../interface'
-import { log } from 'console'
 
 interface IProps {
     val: string
@@ -50,7 +49,7 @@ const Square: React.FC<IProps> = (props) => {
         setAlmost(false)
         setWrong(false)
       }
-    }, [val])
+    }, [val, correct, correctWord, currentPos])
 
     const status: any = Math.floor(squareIdx/5) < reduxRow && (correct ? "correct" : almost ? "almost": wrong ? "wrong" : "")
 
